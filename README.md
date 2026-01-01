@@ -13,7 +13,7 @@ This project implements a piano music generation system using machine learning, 
 
 1. **Upload to Google Drive**:
    - Create a folder named `fds-project` in your Google Drive root.
-   - Upload all the contents of this repository into the `fds-project` folder.
+   - Upload all the classical-music-archive into `fds-project`.
 
 2. **Open in Google Colab**:
    - Go to [Google Colab](https://colab.research.google.com/).
@@ -29,13 +29,6 @@ This project implements a piano music generation system using machine learning, 
    - Follow the cells in order: installation, data loading, training, and generation.
    - The notebook is pre-configured for Mozart dataset but can be adapted.
 
-## Project Structure
-
-```
-fds-project
-|
-- classical-music-archive
-```
 
 ## Requirements
 
