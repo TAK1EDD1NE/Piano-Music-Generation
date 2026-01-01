@@ -31,10 +31,11 @@ This project implements a piano music generation system using machine learning, 
 
 ## Project Structure
 
-- `piano-music-generation.ipynb`: Main notebook with EDA, preprocessing, training, and generation
-- `classical-music-archive/`: MIDI files organized by composer
-- `processed_data_mozart/`: Preprocessed data (generated after running preprocessing)
-- `vocabularies_mozart/`: Token vocabularies (generated after preprocessing)
+```
+fds-project
+|
+- classical-music-archive
+```
 
 ## Requirements
 
